@@ -1,0 +1,13 @@
+Timeframe=1
+EmaFastPeriod=50
+EmaSlowPeriod=200
+RsiPeriod=14
+AtrPeriod=14
+AtrStopMultiplier=2.0
+TakeProfitR=2.0
+RiskPercent=0.5
+MaxSpreadPoints=100
+SlippagePoints=50
+MagicNumber=20260214
+AllowLong=true
+AllowShort=true
